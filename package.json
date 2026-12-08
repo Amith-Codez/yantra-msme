@@ -1,0 +1,13 @@
+{
+  "name": "yantra-web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/js/*.test.mjs",
+    "lint": "eslint public tests/js"
+  },
+  "devDependencies": {
+    "eslint": "^9.16.0"
+  }
+}
