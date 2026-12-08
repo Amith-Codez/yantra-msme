@@ -1,0 +1,13 @@
+@media(prefers-reduced-motion:no-preference){
+.nav-item{transition:background-color 200ms ease-out,color 200ms ease-out}
+.segmented-thumb{transition:transform 200ms cubic-bezier(.2,.8,.2,1)}
+.machine-card{transition:transform 160ms ease-out,border-color 160ms ease-out}.machine-card:active{transform:scale(.985)}
+.bottom-sheet[open]{animation:sheet-up 200ms ease-out}
+.stagger-card{animation:card-enter 200ms ease-out backwards}
+.stagger-card:nth-child(2){animation-delay:30ms}.stagger-card:nth-child(3){animation-delay:60ms}.stagger-card:nth-child(4){animation-delay:90ms}.stagger-card:nth-child(5){animation-delay:120ms}.stagger-card:nth-child(6){animation-delay:150ms}.stagger-card:nth-child(7){animation-delay:180ms}.stagger-card:nth-child(8){animation-delay:210ms}
+.grid-fade{animation:grid-enter 180ms ease-out}.toast{animation:toast-in 180ms ease-out}
+}
+@keyframes sheet-up{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+@keyframes card-enter{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+@keyframes grid-enter{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}
+@keyframes toast-in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
