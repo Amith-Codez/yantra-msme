@@ -1,0 +1,54 @@
+[
+  {
+    "id": "small_motor",
+    "label": {
+      "en": "Small Motor (≤ 15 kW)",
+      "hi": "छोटी मोटर (≤ 15 kW)",
+      "mr": "लहान मोटर (≤ 15 kW)"
+    },
+    "source_note": "ISO 10816-1 Class I (machines up to 15 kW)",
+    "ab": 0.71,
+    "bc": 1.8,
+    "cd": 4.5,
+    "service_interval_hours": 2000
+  },
+  {
+    "id": "medium_rigid",
+    "label": {
+      "en": "Medium Machine, Rigid Base (15–300 kW)",
+      "hi": "मध्यम मशीन, पक्का बेस (15–300 kW)",
+      "mr": "मध्यम मशीन, भक्कम पाया (15–300 kW)"
+    },
+    "source_note": "ISO 10816-3 / ISO 20816-3 Group 2, rigid foundation",
+    "ab": 1.4,
+    "bc": 2.8,
+    "cd": 4.5,
+    "service_interval_hours": 2000
+  },
+  {
+    "id": "medium_flexible",
+    "label": {
+      "en": "Medium Machine, Flexible Base (15–300 kW)",
+      "hi": "मध्यम मशीन, लचीला बेस (15–300 kW)",
+      "mr": "मध्यम मशीन, लवचिक पाया (15–300 kW)"
+    },
+    "source_note": "ISO 10816-3 / ISO 20816-3 Group 2, flexible foundation",
+    "ab": 2.3,
+    "bc": 4.5,
+    "cd": 7.1,
+    "service_interval_hours": 1500
+  },
+  {
+    "id": "large_rigid",
+    "label": {
+      "en": "Large Machine, Rigid Base (> 300 kW)",
+      "hi": "बड़ी मशीन, पक्का बेस (> 300 kW)",
+      "mr": "मोठी मशीन, भक्कम पाया (> 300 kW)"
+    },
+    "source_note": "ISO 10816-3 / ISO 20816-3 Group 1, rigid foundation",
+    "ab": 2.3,
+    "bc": 4.5,
+    "cd": 7.1,
+    "service_interval_hours": 1500
+  }
+]

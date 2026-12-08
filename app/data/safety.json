@@ -1,0 +1,54 @@
+{
+  "safety_steps": [
+    {
+      "id": "S1",
+      "text": {
+        "en": "Inform the machine operator and bring the machine to a complete stop.",
+        "hi": "ऑपरेटर को सूचित करें और मशीन को पूरी तरह बंद करें।",
+        "mr": "ऑपरेटरला कळवा आणि मशीन पूर्णपणे बंद करा."
+      }
+    },
+    {
+      "id": "S2",
+      "text": {
+        "en": "Perform Lock-Out / Tag-Out (LOTO): isolate main power, apply personal padlock, and attach warning tag.",
+        "hi": "लॉक-आउट / टैग-आउट (LOTO) करें: मुख्य बिजली बंद करें, ताला लगाएं और चेतावनी टैग लगाएं।",
+        "mr": "लॉक-आउट / टॅग-आउट (LOTO) करा: मुख्य वीज पुरवठा बंद करा, कुलूप लावा आणि धोक्याचा टॅग लावा."
+      }
+    },
+    {
+      "id": "S3",
+      "text": {
+        "en": "Verify zero energy: press start briefly to confirm isolation and wait until all rotating parts stop.",
+        "hi": "जीरो एनर्जी जांचें: स्टार्ट बटन दबाकर बिजली न होने की पुष्टि करें और सभी घूमते पुर्जे रुकने का इंतजार करें।",
+        "mr": "झिरो एनर्जी तपासा: स्टार्ट बटण दाबून वीज नसल्याची खात्री करा आणि सर्व फिरणारे भाग थांबेपर्यंत थांबा."
+      }
+    },
+    {
+      "id": "S4",
+      "text": {
+        "en": "Wear required PPE: safety goggles, cut/oil-resistant gloves, and safety shoes.",
+        "hi": "जरूरी सुरक्षा उपकरण (PPE) पहनें: सेफ्टी चश्मा, दस्ताने और सेफ्टी जूते।",
+        "mr": "आवश्यक सुरक्षा साधने (PPE) वापरा: सेफ्टी गॉगल्स, हातमोजे आणि सेफ्टी शूज."
+      }
+    }
+  ],
+  "closing_steps": [
+    {
+      "id": "C1",
+      "text": {
+        "en": "Clear all tools, refit guards, remove LOTO locks, and run a short no-load test.",
+        "hi": "सभी औजार हटाएं, सेफ्टी गार्ड लगाएं, LOTO ताला खोलें और बिना लोड के टेस्ट रन करें।",
+        "mr": "सर्व अवजारे बाजूला करा, सेफ्टी गार्ड बसवा, LOTO कुलूप काढा आणि लोडशिवाय टेस्ट रन घ्या."
+      }
+    },
+    {
+      "id": "C2",
+      "text": {
+        "en": "Record a post-repair reading in Yantra before handing the machine back to production.",
+        "hi": "मशीन को उत्पादन के लिए सौंपने से पहले यंत्र ऐप में नई रीडिंग दर्ज करें।",
+        "mr": "मशीन उत्पादनासाठी देण्यापूर्वी यंत्र ॲपमध्ये नवीन रीडिंग नोंदवा."
+      }
+    }
+  ]
+}

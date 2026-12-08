@@ -1,0 +1,304 @@
+[
+  {
+    "id": "bearing_failure",
+    "cause": {
+      "en": "Severe bearing wear or seizure risk",
+      "hi": "बियरिंग में गंभीर घिसाव या जाम होने का खतरा",
+      "mr": "बेअरिंगची गंभीर झीज किंवा जाम होण्याचा धोका"
+    },
+    "checks": [
+      {
+        "en": "Inspect bearing housing for metal flakes, pitting, or play",
+        "hi": "बियरिंग हाउसिंग में धातु के कण, गड्ढे या ढीलापन जांचें",
+        "mr": "बेअरिंग हाऊसिंगमध्ये धातूचे कण, खड्डे किंवा प्ले तपासा"
+      },
+      {
+        "en": "Check shaft journal and bearing seat for scoring",
+        "hi": "शाफ्ट जर्नल और बियरिंग सीट पर खरोंच की जांच करें",
+        "mr": "शाफ्ट जर्नल आणि बेअरिंग सीटवर ओरखडे आहेत का तपासा"
+      }
+    ],
+    "task": {
+      "id": "replace_bearing",
+      "title": {
+        "en": "Replace damaged bearing and re-grease housing",
+        "hi": "खराब बियरिंग बदलें और हाउसिंग में नया ग्रीस भरें",
+        "mr": "खराब झालेले बेअरिंग बदला आणि हाऊसिंगला नवीन ग्रीस लावा"
+      },
+      "est_hours": 3.0,
+      "parts": ["Replacement bearing", "High-temp bearing grease", "Shaft seal"]
+    },
+    "when": {
+      "any": [
+        {
+          "all": [
+            {"signal": "zone_rank", "op": "eq", "value": 3},
+            {"signal": "temp_level", "op": "eq", "value": "critical"}
+          ]
+        },
+        {
+          "all": [
+            {"signal": "quick.sound", "op": "eq", "value": "grinding"},
+            {"signal": "quick.heat", "op": "eq", "value": "too_hot"}
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "lubrication",
+    "cause": {
+      "en": "Bearing likely needs lubrication or oil level is low",
+      "hi": "बियरिंग को ग्रीस/तेल की कमी या लुब्रिकेशन की जरूरत है",
+      "mr": "बेअरिंगला ग्रीस किंवा तेलाची कमतरता आहे"
+    },
+    "checks": [
+      {
+        "en": "Check grease fitting, oil sight glass, and lubricant condition",
+        "hi": "ग्रीस निप्पल, ऑयल गेज और ग्रीस की स्थिति जांचें",
+        "mr": "ग्रीस निपल, ऑईल लेव्हल आणि ग्रीसची स्थिती तपासा"
+      },
+      {
+        "en": "Verify cooling fan and bearing housing airflow are clear",
+        "hi": "जांचें कि कूलिंग फैन और बियरिंग के पास हवा का रास्ता साफ है",
+        "mr": "कूलिंग फॅन आणि बेअरिंगभोवती हवा खेळती आहे का तपासा"
+      }
+    ],
+    "task": {
+      "id": "lubricate_bearing",
+      "title": {
+        "en": "Clean grease ports and lubricate bearings",
+        "hi": "ग्रीस पॉइंट साफ करें और बियरिंग में ग्रीस भरें",
+        "mr": "ग्रीस पॉईंट्स स्वच्छ करून बेअरिंगला ग्रीस भरा"
+      },
+      "est_hours": 1.0,
+      "parts": ["Bearing grease (NLGI 2)", "Lint-free wipes"]
+    },
+    "when": {
+      "all": [
+        {"signal": "zone_rank", "op": "gte", "value": 2},
+        {
+          "any": [
+            {"signal": "temp_level", "op": "in", "value": ["warn", "critical"]},
+            {"signal": "temp_above_baseline", "op": "eq", "value": true}
+          ]
+        },
+        {
+          "any": [
+            {"signal": "zone_rank", "op": "lt", "value": 3},
+            {"signal": "temp_level", "op": "ne", "value": "critical"}
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "mechanical_looseness_misalignment_imbalance",
+    "cause": {
+      "en": "Mechanical looseness, shaft misalignment, or rotor imbalance",
+      "hi": "मशीन के बोल्ट ढीले हैं, शाफ्ट एलाइनमेंट बिगड़ा है या असंतुलन है",
+      "mr": "बोल्ट सैल असणे, शाफ्ट मिसअलाईनमेंट किंवा रोटर असंतुलन"
+    },
+    "checks": [
+      {
+        "en": "Check foundation anchor bolts, motor mounts, and coupling bolts",
+        "hi": "फाउंडेशन बोल्ट, मोटर माउंट और कपलिंग बोल्ट जांचें",
+        "mr": "फाउंडेशन अँकर बोल्ट, मोटर माउंट आणि कपलिंग बोल्ट तपासा"
+      },
+      {
+        "en": "Check shaft coupling alignment and pulley/chuck balance",
+        "hi": "शाफ्ट कपलिंग एलाइनमेंट और पुली/चक का संतुलन जांचें",
+        "mr": "शाफ्ट कपलिंग अलाईनमेंट आणि पुली/चकचा बॅलन्स तपासा"
+      }
+    ],
+    "task": {
+      "id": "tighten_and_align",
+      "title": {
+        "en": "Tighten mounts, check alignment, and balance rotating parts",
+        "hi": "माउंट कसें, एलाइनमेंट ठीक करें और घूमने वाले हिस्से संतुलित करें",
+        "mr": "माउंट घट्ट करा, अलाईनमेंट तपासा आणि फिरणारे भाग बॅलन्स करा"
+      },
+      "est_hours": 2.0,
+      "parts": ["Alignment shims", "Spring washers / locknuts"]
+    },
+    "when": {
+      "all": [
+        {"signal": "zone_rank", "op": "gte", "value": 2},
+        {"signal": "temp_level", "op": "eq", "value": "normal"},
+        {"signal": "temp_above_baseline", "op": "eq", "value": false},
+        {"signal": "current_level", "op": "eq", "value": "normal"},
+        {"signal": "quick.heat", "op": "ne", "value": "too_hot"}
+      ]
+    }
+  },
+  {
+    "id": "overload",
+    "cause": {
+      "en": "Motor drawing excessive current (mechanical or cutting overload)",
+      "hi": "मोटर ज्यादा करंट ले रही है (ओवरलोड या अधिक कटिंग लोड)",
+      "mr": "मोटर जास्त करंट घेत आहे (ओव्हरलोड किंवा जास्त कटिंग लोड)"
+    },
+    "checks": [
+      {
+        "en": "Check for dull cutting tools, jammed slides, or excessive feed",
+        "hi": "जांचें कि टूल घिसा हुआ है, स्लाइड जाम है या फीड ज्यादा है",
+        "mr": "टूल बोथट झाले आहे का, स्लाईड अडकली आहे का किंवा फीड जास्त आहे का तपासा"
+      },
+      {
+        "en": "Check supply voltage balance and thermal overload relay setting",
+        "hi": "तीनों फेज वोल्टेज और ओवरलोड रिले सेटिंग की जांच करें",
+        "mr": "तिन्ही फेजचे व्होल्टेज आणि ओव्हरलोड रिले सेटिंग तपासा"
+      }
+    ],
+    "task": {
+      "id": "relieve_overload",
+      "title": {
+        "en": "Inspect drive load, clear binding, and verify electrical supply",
+        "hi": "ड्राइव लोड जांचें, रुकावट दूर करें और बिजली सप्लाई जांचें",
+        "mr": "ड्राईव्ह लोड तपासा, अडथळा दूर करा आणि वीज पुरवठा तपासा"
+      },
+      "est_hours": 1.5,
+      "parts": ["Replacement tool insert (if worn)"]
+    },
+    "when": {
+      "all": [
+        {"signal": "current_level", "op": "in", "value": ["warn", "critical"]}
+      ]
+    }
+  },
+  {
+    "id": "underload_belt_slip",
+    "cause": {
+      "en": "Low motor current suggesting belt slip, broken drive, or air-lock",
+      "hi": "मोटर करंट बहुत कम है — बेल्ट फिसलने या ड्राइव टूटने का संकेत",
+      "mr": "मोटर करंट खूप कमी आहे — बेल्ट घसरणे किंवा ड्राईव्ह तुटल्याची शक्यता"
+    },
+    "checks": [
+      {
+        "en": "Inspect V-belts for glazing, cracks, or loose tension",
+        "hi": "वी-बेल्ट में ढीलापन, दरार या फिसलन जांचें",
+        "mr": "व्ही-बेल्ट सैल झाला आहे का, चिरला आहे का किंवा घसरतो का ते तपासा"
+      },
+      {
+        "en": "Check coupling key and drive pulley grub screws",
+        "hi": "कपलिंग की और पुली स्क्रू की जांच करें",
+        "mr": "कपलिंग की आणि पुली स्क्रू तपासा"
+      }
+    ],
+    "task": {
+      "id": "tension_or_replace_belt",
+      "title": {
+        "en": "Adjust belt tension or replace worn drive belt",
+        "hi": "बेल्ट का तनाव ठीक करें या घिसी बेल्ट बदलें",
+        "mr": "बेल्टचा ताण योग्य करा किंवा झिजलेला बेल्ट बदला"
+      },
+      "est_hours": 1.0,
+      "parts": ["Matched V-belt set"]
+    },
+    "when": {
+      "all": [
+        {"signal": "underload", "op": "eq", "value": true}
+      ]
+    }
+  },
+  {
+    "id": "service_due",
+    "cause": {
+      "en": "Scheduled preventive service interval reached",
+      "hi": "नियमित सर्विस का समय पूरा हो गया है",
+      "mr": "नियमित सर्व्हिसिंगची वेळ पूर्ण झाली आहे"
+    },
+    "checks": [
+      {
+        "en": "Review filters, coolant quality, oil levels, and fasteners",
+        "hi": "फिल्टर, कूलेंट, ऑयल लेवल और सभी बोल्ट जांचें",
+        "mr": "फिल्टर, कूलंट, ऑईल लेव्हल आणि सर्व बोल्ट तपासा"
+      }
+    ],
+    "task": {
+      "id": "preventive_service",
+      "title": {
+        "en": "Perform scheduled preventive maintenance service",
+        "hi": "नियमित प्रिवेंटिव मेंटेनेंस सर्विस करें",
+        "mr": "नियमित प्रतिबंधात्मक देखभाल सर्व्हिस पूर्ण करा"
+      },
+      "est_hours": 2.0,
+      "parts": ["Lubricating oil", "Oil/air filter", "Grease cartridge"]
+    },
+    "when": {
+      "all": [
+        {"signal": "service_overdue", "op": "eq", "value": true}
+      ]
+    }
+  },
+  {
+    "id": "leak_or_smell",
+    "cause": {
+      "en": "Oil/coolant leak or burning smell reported",
+      "hi": "तेल/कूलेंट रिसाव या जलने की गंध की सूचना",
+      "mr": "तेल/कूलंट गळती किंवा जळण्याचा वास आढळला"
+    },
+    "checks": [
+      {
+        "en": "Trace oil or coolant hoses, seals, and sump gaskets for leaks",
+        "hi": "पाइप, सील और टैंक गैसकेट में रिसाव की जगह खोजें",
+        "mr": "पाईप्स, सील आणि गॅस्केटमधून गळती कुठे होते आहे ते तपासा"
+      },
+      {
+        "en": "Inspect terminal box, belts, and brakes for scorching smell",
+        "hi": "टर्मिनल बॉक्स, बेल्ट और ब्रेक में जलने की गंध की जांच करें",
+        "mr": "टर्मिनल बॉक्स, बेल्ट आणि ब्रेक जळत आहेत का ते तपासा"
+      }
+    ],
+    "task": {
+      "id": "fix_leak_or_burn",
+      "title": {
+        "en": "Locate and seal leak or inspect electrical/belt heat source",
+        "hi": "रिसाव बंद करें या जलने का स्रोत जांच कर ठीक करें",
+        "mr": "गळती शोधा व बंद करा किंवा उष्णतेचा स्रोत तपासून दुरुस्त करा"
+      },
+      "est_hours": 1.5,
+      "parts": ["Oil seal / O-ring kit", "Hose clamp"]
+    },
+    "when": {
+      "all": [
+        {"signal": "quick.leak_or_smell", "op": "eq", "value": true}
+      ]
+    }
+  },
+  {
+    "id": "breakdown",
+    "cause": {
+      "en": "Machine stopped / breakdown reported",
+      "hi": "मशीन बंद हो गई है / ब्रेकडाउन रिपोर्ट किया गया",
+      "mr": "मशीन बंद पडली आहे / बिघाड नोंदवला आहे"
+    },
+    "checks": [
+      {
+        "en": "Interview operator on last sound, alarm, or trip before stop",
+        "hi": "मशीन रुकने से पहले की आवाज या अलार्म के बारे में ऑपरेटर से पूछें",
+        "mr": "मशीन बंद पडण्यापूर्वी आलेला आवाज किंवा अलार्मबद्दल ऑपरेटरला विचारा"
+      },
+      {
+        "en": "Inspect main breaker, drive fault code, and mechanical jam",
+        "hi": "मेन ब्रेकर, ड्राइव फॉल्ट कोड और यांत्रिक जाम जांचें",
+        "mr": "मेन ब्रेकर, ड्राईव्ह फॉल्ट कोड आणि यांत्रिक जाम तपासा"
+      }
+    ],
+    "task": {
+      "id": "emergency_breakdown_repair",
+      "title": {
+        "en": "Diagnose breakdown root cause and restore safe operation",
+        "hi": "ब्रेकडाउन का कारण खोजें और मशीन को सुरक्षित रूप से चालू करें",
+        "mr": "बिघाडाचे मूळ कारण शोधून मशीन सुरक्षितपणे सुरू करा"
+      },
+      "est_hours": 4.0,
+      "parts": ["To be confirmed after inspection"]
+    },
+    "when": {
+      "all": [
+        {"signal": "breakdown", "op": "eq", "value": true}
+      ]
+    }
+  }
+]

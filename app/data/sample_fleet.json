@@ -1,0 +1,207 @@
+[
+  {
+    "id": "cnc-lathe-1",
+    "name": "CNC Lathe 1",
+    "machine_class": "medium_rigid",
+    "rated_current_a": 20.0,
+    "criticality": {
+      "bottleneck": true,
+      "has_standby": false,
+      "downtime_cost_per_hour": 6500.0
+    },
+    "drift": {
+      "vibration_per_day": 0.22,
+      "bearing_temp_per_day": 1.5,
+      "current_per_day": 0.2,
+      "hours_per_day": 14.0
+    },
+    "readings": [
+      {"timestamp": "2026-11-23T09:00:00Z", "mode": "meter", "vibration_rms": 2.1, "bearing_temp_c": 62.0, "ambient_temp_c": 31.0, "current_a": 19.2, "hours_since_service": 1450},
+      {"timestamp": "2026-11-25T09:00:00Z", "mode": "meter", "vibration_rms": 2.5, "bearing_temp_c": 66.0, "ambient_temp_c": 31.0, "current_a": 19.5, "hours_since_service": 1478},
+      {"timestamp": "2026-11-27T09:00:00Z", "mode": "meter", "vibration_rms": 2.9, "bearing_temp_c": 71.0, "ambient_temp_c": 32.0, "current_a": 19.8, "hours_since_service": 1506},
+      {"timestamp": "2026-11-29T09:00:00Z", "mode": "meter", "vibration_rms": 3.4, "bearing_temp_c": 76.0, "ambient_temp_c": 32.0, "current_a": 20.1, "hours_since_service": 1534},
+      {"timestamp": "2026-12-01T09:00:00Z", "mode": "meter", "vibration_rms": 3.9, "bearing_temp_c": 81.0, "ambient_temp_c": 31.0, "current_a": 20.4, "hours_since_service": 1562},
+      {"timestamp": "2026-12-03T09:00:00Z", "mode": "meter", "vibration_rms": 4.3, "bearing_temp_c": 86.0, "ambient_temp_c": 32.0, "current_a": 20.7, "hours_since_service": 1590},
+      {"timestamp": "2026-12-05T09:00:00Z", "mode": "meter", "vibration_rms": 4.8, "bearing_temp_c": 90.0, "ambient_temp_c": 32.0, "current_a": 20.9, "hours_since_service": 1620},
+      {"timestamp": "2026-12-07T09:00:00Z", "mode": "meter", "vibration_rms": 5.2, "bearing_temp_c": 94.0, "ambient_temp_c": 32.0, "current_a": 21.0, "hours_since_service": 1650}
+    ]
+  },
+  {
+    "id": "vmc-1",
+    "name": "VMC 1",
+    "machine_class": "medium_rigid",
+    "rated_current_a": 25.0,
+    "criticality": {
+      "bottleneck": true,
+      "has_standby": false,
+      "downtime_cost_per_hour": 5500.0
+    },
+    "drift": {
+      "vibration_per_day": 0.16,
+      "bearing_temp_per_day": 0.4,
+      "current_per_day": 0.1,
+      "hours_per_day": 12.0
+    },
+    "readings": [
+      {"timestamp": "2026-11-23T09:30:00Z", "mode": "meter", "vibration_rms": 1.5, "bearing_temp_c": 49.0, "ambient_temp_c": 31.0, "current_a": 22.0, "hours_since_service": 932},
+      {"timestamp": "2026-11-25T09:30:00Z", "mode": "meter", "vibration_rms": 1.7, "bearing_temp_c": 50.0, "ambient_temp_c": 31.0, "current_a": 22.1, "hours_since_service": 956},
+      {"timestamp": "2026-11-27T09:30:00Z", "mode": "meter", "vibration_rms": 2.0, "bearing_temp_c": 51.0, "ambient_temp_c": 31.0, "current_a": 22.3, "hours_since_service": 980},
+      {"timestamp": "2026-11-29T09:30:00Z", "mode": "meter", "vibration_rms": 2.3, "bearing_temp_c": 52.0, "ambient_temp_c": 31.0, "current_a": 22.4, "hours_since_service": 1004},
+      {"timestamp": "2026-12-01T09:30:00Z", "mode": "meter", "vibration_rms": 2.6, "bearing_temp_c": 54.0, "ambient_temp_c": 31.0, "current_a": 22.6, "hours_since_service": 1028},
+      {"timestamp": "2026-12-03T09:30:00Z", "mode": "meter", "vibration_rms": 3.0, "bearing_temp_c": 55.0, "ambient_temp_c": 31.0, "current_a": 22.7, "hours_since_service": 1052},
+      {"timestamp": "2026-12-05T09:30:00Z", "mode": "meter", "vibration_rms": 3.4, "bearing_temp_c": 57.0, "ambient_temp_c": 31.0, "current_a": 22.9, "hours_since_service": 1076},
+      {"timestamp": "2026-12-07T09:30:00Z", "mode": "meter", "vibration_rms": 3.8, "bearing_temp_c": 58.0, "ambient_temp_c": 31.0, "current_a": 23.0, "hours_since_service": 1100}
+    ]
+  },
+  {
+    "id": "grinding-machine",
+    "name": "Grinding Machine",
+    "machine_class": "medium_rigid",
+    "rated_current_a": 15.0,
+    "criticality": {
+      "bottleneck": false,
+      "has_standby": false,
+      "downtime_cost_per_hour": 3200.0
+    },
+    "drift": {
+      "vibration_per_day": 0.11,
+      "bearing_temp_per_day": 1.1,
+      "current_per_day": 0.05,
+      "hours_per_day": 10.0
+    },
+    "readings": [
+      {"timestamp": "2026-11-25T10:00:00Z", "mode": "meter", "vibration_rms": 1.8, "bearing_temp_c": 61.0, "ambient_temp_c": 31.0, "current_a": 13.7, "hours_since_service": 1080},
+      {"timestamp": "2026-11-27T10:00:00Z", "mode": "meter", "vibration_rms": 2.0, "bearing_temp_c": 64.0, "ambient_temp_c": 31.0, "current_a": 13.7, "hours_since_service": 1100},
+      {"timestamp": "2026-11-29T10:00:00Z", "mode": "meter", "vibration_rms": 2.3, "bearing_temp_c": 66.0, "ambient_temp_c": 32.0, "current_a": 13.8, "hours_since_service": 1120},
+      {"timestamp": "2026-12-01T10:00:00Z", "mode": "meter", "vibration_rms": 2.5, "bearing_temp_c": 69.0, "ambient_temp_c": 32.0, "current_a": 13.8, "hours_since_service": 1140},
+      {"timestamp": "2026-12-03T10:00:00Z", "mode": "meter", "vibration_rms": 2.8, "bearing_temp_c": 72.0, "ambient_temp_c": 32.0, "current_a": 13.9, "hours_since_service": 1160},
+      {"timestamp": "2026-12-05T10:00:00Z", "mode": "meter", "vibration_rms": 3.0, "bearing_temp_c": 74.0, "ambient_temp_c": 32.0, "current_a": 14.0, "hours_since_service": 1180},
+      {"timestamp": "2026-12-07T10:00:00Z", "mode": "meter", "vibration_rms": 3.1, "bearing_temp_c": 76.0, "ambient_temp_c": 32.0, "current_a": 14.0, "hours_since_service": 1200}
+    ]
+  },
+  {
+    "id": "air-compressor",
+    "name": "Air Compressor",
+    "machine_class": "medium_flexible",
+    "rated_current_a": 25.0,
+    "criticality": {
+      "bottleneck": true,
+      "has_standby": false,
+      "downtime_cost_per_hour": 5200.0
+    },
+    "drift": {
+      "vibration_per_day": 0.0,
+      "bearing_temp_per_day": 0.2,
+      "current_per_day": 0.3,
+      "hours_per_day": 16.0
+    },
+    "readings": [
+      {"timestamp": "2026-11-25T10:30:00Z", "mode": "meter", "vibration_rms": 2.0, "bearing_temp_c": 52.0, "ambient_temp_c": 32.0, "current_a": 25.8, "hours_since_service": 708},
+      {"timestamp": "2026-11-27T10:30:00Z", "mode": "meter", "vibration_rms": 2.0, "bearing_temp_c": 53.0, "ambient_temp_c": 32.0, "current_a": 26.4, "hours_since_service": 740},
+      {"timestamp": "2026-11-29T10:30:00Z", "mode": "meter", "vibration_rms": 2.0, "bearing_temp_c": 53.0, "ambient_temp_c": 32.0, "current_a": 27.0, "hours_since_service": 772},
+      {"timestamp": "2026-12-01T10:30:00Z", "mode": "meter", "vibration_rms": 2.0, "bearing_temp_c": 54.0, "ambient_temp_c": 32.0, "current_a": 27.6, "hours_since_service": 804},
+      {"timestamp": "2026-12-03T10:30:00Z", "mode": "meter", "vibration_rms": 2.0, "bearing_temp_c": 54.0, "ambient_temp_c": 32.0, "current_a": 28.1, "hours_since_service": 836},
+      {"timestamp": "2026-12-05T10:30:00Z", "mode": "meter", "vibration_rms": 2.0, "bearing_temp_c": 55.0, "ambient_temp_c": 32.0, "current_a": 28.6, "hours_since_service": 868},
+      {"timestamp": "2026-12-07T10:30:00Z", "mode": "meter", "vibration_rms": 2.0, "bearing_temp_c": 55.0, "ambient_temp_c": 32.0, "current_a": 29.0, "hours_since_service": 900}
+    ]
+  },
+  {
+    "id": "hydraulic-press",
+    "name": "Hydraulic Press",
+    "machine_class": "medium_rigid",
+    "rated_current_a": 22.0,
+    "criticality": {
+      "bottleneck": false,
+      "has_standby": true,
+      "downtime_cost_per_hour": 2800.0
+    },
+    "drift": {
+      "vibration_per_day": 0.01,
+      "bearing_temp_per_day": 0.1,
+      "current_per_day": 0.05,
+      "hours_per_day": 14.0
+    },
+    "readings": [
+      {"timestamp": "2026-11-27T11:00:00Z", "mode": "meter", "vibration_rms": 1.0, "bearing_temp_c": 48.0, "ambient_temp_c": 32.0, "current_a": 17.6, "hours_since_service": 2000},
+      {"timestamp": "2026-11-29T11:00:00Z", "mode": "meter", "vibration_rms": 1.1, "bearing_temp_c": 49.0, "ambient_temp_c": 32.0, "current_a": 17.8, "hours_since_service": 2028},
+      {"timestamp": "2026-12-01T11:00:00Z", "mode": "meter", "vibration_rms": 1.0, "bearing_temp_c": 49.0, "ambient_temp_c": 32.0, "current_a": 17.7, "hours_since_service": 2056},
+      {"timestamp": "2026-12-03T11:00:00Z", "mode": "meter", "vibration_rms": 1.1, "bearing_temp_c": 50.0, "ambient_temp_c": 32.0, "current_a": 17.9, "hours_since_service": 2084},
+      {"timestamp": "2026-12-05T11:00:00Z", "mode": "meter", "vibration_rms": 1.1, "bearing_temp_c": 50.0, "ambient_temp_c": 32.0, "current_a": 18.0, "hours_since_service": 2112},
+      {"timestamp": "2026-12-07T11:00:00Z", "mode": "meter", "vibration_rms": 1.1, "bearing_temp_c": 50.0, "ambient_temp_c": 32.0, "current_a": 18.0, "hours_since_service": 2140}
+    ]
+  },
+  {
+    "id": "cnc-lathe-2",
+    "name": "CNC Lathe 2",
+    "machine_class": "medium_rigid",
+    "rated_current_a": 18.0,
+    "criticality": {
+      "bottleneck": false,
+      "has_standby": true,
+      "downtime_cost_per_hour": 4200.0
+    },
+    "drift": {
+      "vibration_per_day": 0.005,
+      "bearing_temp_per_day": 0.05,
+      "current_per_day": 0.02,
+      "hours_per_day": 10.0
+    },
+    "readings": [
+      {"timestamp": "2026-11-23T11:30:00Z", "mode": "meter", "vibration_rms": 0.85, "bearing_temp_c": 46.0, "ambient_temp_c": 31.0, "current_a": 14.2, "hours_since_service": 510},
+      {"timestamp": "2026-11-25T11:30:00Z", "mode": "meter", "vibration_rms": 0.88, "bearing_temp_c": 46.0, "ambient_temp_c": 31.0, "current_a": 14.3, "hours_since_service": 530},
+      {"timestamp": "2026-11-27T11:30:00Z", "mode": "meter", "vibration_rms": 0.86, "bearing_temp_c": 47.0, "ambient_temp_c": 31.0, "current_a": 14.2, "hours_since_service": 550},
+      {"timestamp": "2026-11-29T11:30:00Z", "mode": "meter", "vibration_rms": 0.90, "bearing_temp_c": 47.0, "ambient_temp_c": 31.0, "current_a": 14.4, "hours_since_service": 570},
+      {"timestamp": "2026-12-01T11:30:00Z", "mode": "meter", "vibration_rms": 0.89, "bearing_temp_c": 47.0, "ambient_temp_c": 31.0, "current_a": 14.4, "hours_since_service": 590},
+      {"timestamp": "2026-12-03T11:30:00Z", "mode": "meter", "vibration_rms": 0.91, "bearing_temp_c": 48.0, "ambient_temp_c": 31.0, "current_a": 14.5, "hours_since_service": 610},
+      {"timestamp": "2026-12-05T11:30:00Z", "mode": "meter", "vibration_rms": 0.90, "bearing_temp_c": 48.0, "ambient_temp_c": 31.0, "current_a": 14.5, "hours_since_service": 630},
+      {"timestamp": "2026-12-07T11:30:00Z", "mode": "meter", "vibration_rms": 0.90, "bearing_temp_c": 48.0, "ambient_temp_c": 31.0, "current_a": 14.5, "hours_since_service": 650}
+    ]
+  },
+  {
+    "id": "conveyor-motor",
+    "name": "Conveyor Motor",
+    "machine_class": "small_motor",
+    "rated_current_a": 8.0,
+    "criticality": {
+      "bottleneck": false,
+      "has_standby": false,
+      "downtime_cost_per_hour": 1800.0
+    },
+    "drift": {
+      "vibration_per_day": 0.004,
+      "bearing_temp_per_day": 0.05,
+      "current_per_day": 0.01,
+      "hours_per_day": 12.0
+    },
+    "readings": [
+      {"timestamp": "2026-11-25T12:00:00Z", "mode": "meter", "vibration_rms": 0.42, "bearing_temp_c": 43.0, "ambient_temp_c": 31.0, "current_a": 6.1, "hours_since_service": 276},
+      {"timestamp": "2026-11-27T12:00:00Z", "mode": "meter", "vibration_rms": 0.44, "bearing_temp_c": 43.0, "ambient_temp_c": 31.0, "current_a": 6.1, "hours_since_service": 300},
+      {"timestamp": "2026-11-29T12:00:00Z", "mode": "meter", "vibration_rms": 0.43, "bearing_temp_c": 44.0, "ambient_temp_c": 31.0, "current_a": 6.2, "hours_since_service": 324},
+      {"timestamp": "2026-12-01T12:00:00Z", "mode": "meter", "vibration_rms": 0.45, "bearing_temp_c": 44.0, "ambient_temp_c": 31.0, "current_a": 6.2, "hours_since_service": 348},
+      {"timestamp": "2026-12-03T12:00:00Z", "mode": "meter", "vibration_rms": 0.44, "bearing_temp_c": 44.0, "ambient_temp_c": 31.0, "current_a": 6.2, "hours_since_service": 372},
+      {"timestamp": "2026-12-05T12:00:00Z", "mode": "meter", "vibration_rms": 0.45, "bearing_temp_c": 44.0, "ambient_temp_c": 31.0, "current_a": 6.2, "hours_since_service": 396},
+      {"timestamp": "2026-12-07T12:00:00Z", "mode": "meter", "vibration_rms": 0.44, "bearing_temp_c": 44.0, "ambient_temp_c": 31.0, "current_a": 6.2, "hours_since_service": 420}
+    ]
+  },
+  {
+    "id": "coolant-pump",
+    "name": "Coolant Pump",
+    "machine_class": "small_motor",
+    "rated_current_a": 4.0,
+    "criticality": {
+      "bottleneck": false,
+      "has_standby": true,
+      "downtime_cost_per_hour": 1200.0
+    },
+    "drift": {
+      "vibration_per_day": 0.01,
+      "bearing_temp_per_day": 0.1,
+      "current_per_day": 0.01,
+      "hours_per_day": 10.0
+    },
+    "readings": [
+      {"timestamp": "2026-12-05T12:30:00Z", "mode": "meter", "vibration_rms": 0.48, "bearing_temp_c": 41.0, "ambient_temp_c": 31.0, "current_a": 3.0, "hours_since_service": 160},
+      {"timestamp": "2026-12-07T12:30:00Z", "mode": "meter", "vibration_rms": 0.50, "bearing_temp_c": 42.0, "ambient_temp_c": 31.0, "current_a": 3.1, "hours_since_service": 180}
+    ]
+  }
+]
