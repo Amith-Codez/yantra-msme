@@ -1,5 +1,5 @@
 # Environments
-.venv/
+.venv
 venv/
 .env
 .env.*
@@ -24,7 +24,7 @@ htmlcov/
 coverage.xml
 
 # Node
-node_modules/
+node_modules
 
 # OS / Editor
 .DS_Store

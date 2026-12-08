@@ -108,14 +108,14 @@ async def parse_voice_ai(
     model: TextModel,
     cache: TTLLRUCache[VoiceEnrichmentSchema],
 ) -> tuple[VoiceSuggestion, str]:
-    """Run deterministic voice parser then optionally enrich empty fields via Gemini."""
+    """Run deterministic voice parser then optionally enrich empty fields via the AI chain."""
     det = parse_voice(text, fleet_names)
     if not model.is_configured or not text.strip():
         return det, "template"
 
     key = make_cache_key("voice", lang.value, text, list(fleet_names))
     if (cached := cache.get(key)) is not None:
-        return _merge_voice(det, cached, fleet_names), "gemini"
+        return _merge_voice(det, cached, fleet_names), provider_of(model)
 
     prompt = build_voice_prompt(text, fleet_names, lang)
     try:
@@ -130,4 +130,4 @@ async def parse_voice_ai(
         return det, "template"
 
     cache.set(key, validated)
-    return _merge_voice(det, validated, fleet_names), "gemini"
+    return _merge_voice(det, validated, fleet_names), provider_of(model)

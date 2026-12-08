@@ -59,6 +59,10 @@ def _default_client_factory(api_key: str) -> GenAIClient:
     return genai.Client(api_key=api_key)
 
 
+# The Gemini API rejects request deadlines under 10 s; our own asyncio timeout still caps the wait.
+GEMINI_MIN_DEADLINE_MS = 10_000
+
+
 class GeminiModel:
     """Gemini structured-output adapter with timeout and injected client support."""
 
@@ -98,7 +102,9 @@ class GeminiModel:
             # JSON Schema form: accepts strict models (additionalProperties: false)
             response_json_schema=response_schema.model_json_schema(),
             temperature=0.2,
-            http_options=types.HttpOptions(timeout=int(self._timeout_seconds * 1000)),
+            http_options=types.HttpOptions(
+                timeout=max(GEMINI_MIN_DEADLINE_MS, int(self._timeout_seconds * 1000))
+            ),
         )
         response = client.models.generate_content(
             model=self._model_name,
